@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:30:14.865Z",
+  "generatedAt": "2026-12-30T14:47:08.529Z",
   "periods": {
     "lastWeek": {
       "start": "2026-12-21",
@@ -7,7 +7,7 @@
     },
     "thisMonth": {
       "start": "2026-12-01",
-      "end": "2026-12-29"
+      "end": "2026-12-30"
     }
   },
   "lastWeek": {
@@ -89,10 +89,10 @@
   },
   "thisMonth": {
     "calls": {
-      "lilian": 63,
-      "mathieu": 52,
-      "clara": 63,
-      "total": 178,
+      "lilian": 0,
+      "mathieu": 0,
+      "clara": 0,
+      "total": 0,
       "byDay": {
         "mar. 1": {
           "total": 0,
@@ -267,14 +267,20 @@
           "lilian": 0,
           "mathieu": 0,
           "clara": 0
+        },
+        "mer. 30": {
+          "total": 0,
+          "lilian": 0,
+          "mathieu": 0,
+          "clara": 0
         }
       }
     },
     "meetings": {
-      "lilian": 27,
-      "mathieu": 20,
-      "clara": 46,
-      "total": 93
+      "lilian": 29,
+      "mathieu": 22,
+      "clara": 49,
+      "total": 100
     },
     "tickets": {
       "lilian": 0,
